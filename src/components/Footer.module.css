@@ -1,0 +1,235 @@
+.footer {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Newsletter band */
+.newsletterBand {
+    background: var(--cream-dark);
+    border-top: 1px solid var(--gray-light);
+    padding: 60px 0;
+}
+
+.newsletterInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.newsletterText {
+    flex: 1;
+}
+
+.newsletterTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-bottom: 6px;
+}
+
+.newsletterSub {
+    color: var(--charcoal-light);
+    font-size: 0.9rem;
+}
+
+.newsletterForm {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.emailInput {
+    padding: 14px 18px;
+    border: 1.5px solid var(--gray-light);
+    border-radius: var(--radius-sm);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    background: var(--white);
+    color: var(--charcoal);
+    width: 280px;
+    transition: border-color 0.2s ease;
+    outline: none;
+}
+
+.emailInput:focus {
+    border-color: var(--red);
+}
+
+.emailInput::placeholder {
+    color: var(--gray);
+}
+
+.successMsg {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(45, 80, 22, 0.1);
+    border: 1px solid rgba(45, 80, 22, 0.3);
+    padding: 16px 24px;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    color: var(--green);
+    font-weight: 500;
+}
+
+/* Main footer */
+.mainFooter {
+    background: #1e2419;
+    padding: 64px 0 0;
+}
+
+.footerGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 48px;
+}
+
+/* Brand column */
+.brandCol {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footerLogo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footerLogoImg {
+    height: 104px;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(1.1);
+}
+
+.brandTagline {
+    font-size: 0.85rem;
+    color: rgba(249, 247, 242, 0.55);
+    line-height: 1.7;
+    max-width: 280px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.socialLink {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(249, 247, 242, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(249, 247, 242, 0.6);
+    transition: all 0.2s ease;
+}
+
+.socialLink:hover {
+    background: rgba(249, 247, 242, 0.1);
+    color: var(--cream);
+    border-color: rgba(249, 247, 242, 0.4);
+}
+
+/* Link columns */
+.linksCol {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.colTitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: rgba(249, 247, 242, 0.4);
+}
+
+.linkList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footerLink {
+    font-size: 0.875rem;
+    color: rgba(249, 247, 242, 0.65);
+    transition: color 0.2s ease;
+}
+
+.footerLink:hover {
+    color: var(--cream);
+}
+
+/* Bottom bar */
+.bottomBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    margin-top: 48px;
+    border-top: 1px solid rgba(249, 247, 242, 0.1);
+}
+
+.copyright {
+    font-size: 0.78rem;
+    color: rgba(249, 247, 242, 0.35);
+}
+
+.legalLinks {
+    display: flex;
+    gap: 24px;
+}
+
+.legalLink {
+    font-size: 0.78rem;
+    color: rgba(249, 247, 242, 0.35);
+    transition: color 0.2s ease;
+}
+
+.legalLink:hover {
+    color: rgba(249, 247, 242, 0.65);
+}
+
+@media (max-width: 900px) {
+    .newsletterInner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletterForm {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .emailInput {
+        width: 100%;
+    }
+
+    .footerGrid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .brandCol {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 500px) {
+    .footerGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottomBar {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
